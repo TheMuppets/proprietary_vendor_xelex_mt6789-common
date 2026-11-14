@@ -589,7 +589,6 @@ PRODUCT_PACKAGES += \
     libvia-ril \
     libviamipc-ril \
     libvpu \
-    libwifi-hal-mtk \
     libwpfa \
     vendor.mediatek.hardware.apuware.apusys@2.0 \
     vendor.mediatek.hardware.apuware.apusys@2.1 \
